@@ -220,7 +220,7 @@ public final class SegmentsManager {
             memoryDirectoryURL: self.azooKeyMemoryDir,
             sharedContainerURL: CompiledUserDictionaryStore.directoryURL(memoryDirectoryURL: self.azooKeyMemoryDir),
             textReplacer: Self.textReplacer,
-            specialCandidateProviders: KanaKanjiConverter.defaultSpecialCandidateProviders,
+            specialCandidateProviders: KanaKanjiConverter.defaultSpecialCandidateProviders + [EmojiSpecialCandidateProvider()],
             zenzaiMode: self.zenzaiMode(
                 leftSideContext: leftSideContext,
                 rightSideContext: rightSideContext,
